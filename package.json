@@ -1,0 +1,26 @@
+{
+  "name": "typescript-foundation-of-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nam-0805/typescript-foundation-of-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nam-0805/typescript-foundation-of-typescript/issues"
+  },
+  "homepage": "https://github.com/Nam-0805/typescript-foundation-of-typescript#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ts-node": "^10.9.2",
+    "typescript": "5.9"
+  }
+}
